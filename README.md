@@ -1,5 +1,5 @@
 # 🐍 Python Development Mastery for Working Professionals 
-### From Core Python → DSA → Databases → API Development → Production-Ready Code
+### From Core Python → Oop → Multi-Threading → Multi-Processing → Asynchronous Programing → DSA → Databases → API Development → Production-Ready Code
 
 > **Course Goal:** By the end of this course, you will be confident writing production-ready Python code, have a clear understanding of DSA concepts, be able to integrate databases, and build APIs — **job-ready skills with real-world application.**
 
@@ -12,7 +12,7 @@
 | 👨‍💻 **Target Audience** | Working Professionals (Beginners to Intermediate to Advanced to Pro Level) |
 | ⏱️ **Total Duration** | ~6 Months (Part-time, 2–3 hrs/day) |
 | 🧠 **Difficulty** | Beginner → Advanced (Progressive Learning) |
-| 🛠️ **Tech Stack** | Python, DSA, SQL, MongoDB, Flask, FastAPI, Git, Linux |
+| 🛠️ **Tech Stack** | Python, DSA, SQL, MongoDB, Flask, FastAPI, Git, Linux, Asynchonous programing, Multi threading & Multi Processing and shared memory objects |
 | 🎯 **Outcome** | Production-Ready Developer with strong DSA Foundation |
 
 ---
